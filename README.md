@@ -6,7 +6,7 @@ LiteTalk — настольный мессенджер для общения, г
 
 ## Скачать LiteTalk
 
-🌐 [Официальный сайт](https://litetalk.pages.dev)
+🌐 [Официальный сайт](https://litetalk.pages.dev/)
 
 Текущая версия: **0.8.9**
 
